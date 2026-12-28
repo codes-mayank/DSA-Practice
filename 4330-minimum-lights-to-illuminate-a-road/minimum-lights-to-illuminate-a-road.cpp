@@ -1,9 +1,5 @@
 class Solution {
 public:
-    int requiredLights(int i) {
-        if (i==0) return 0;
-        return ceil((double)i/3);
-    }
 
     int minLights(vector<int>& lights) {
         int n = lights.size();
@@ -44,7 +40,7 @@ public:
             }
         }
         int r = n-last;
-        ans += requiredLights(r);
+        ans += ceil((double)r/3);
         return ans;
     }
 };
