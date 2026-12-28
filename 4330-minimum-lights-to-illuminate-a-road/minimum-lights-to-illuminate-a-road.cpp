@@ -39,14 +39,12 @@ public:
         for (int i=0; i<n; i++) {
             if (vis[i]) {
                 int r = i - last;
-                cout << r << endl;
-                ans += requiredLights(r);
+                ans += ceil((double)r/3);
                 last = i+1;
             }
         }
         int r = n-last;
-        int temp = requiredLights(r);
-        ans += temp;
+        ans += requiredLights(r);
         return ans;
     }
 };
